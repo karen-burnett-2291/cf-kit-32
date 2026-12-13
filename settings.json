@@ -1,0 +1,10 @@
+{
+  "project": "cf-kit-32",
+  "tag": "f3590210d94",
+  "stack": [
+    "typescript",
+    "java",
+    "elixir"
+  ],
+  "topic": "ml experiments"
+}

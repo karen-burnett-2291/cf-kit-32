@@ -1,2 +1,20 @@
 # cf-kit-32
-monitoring, mostly grpc/react. self-hosting everything.
+
+small pile of notebooks. nothing serious, just useful.
+
+## stack
+
+`nginx`, `redis`, `rust`, `zig`
+
+## layout
+
+- `tests/` — notes
+- `config/` — notes
+- `notes/` — notes
+- `lib/` — drafts
+
+## todo
+
+- [ ] clean up imports
+- [x] polish readme
+
